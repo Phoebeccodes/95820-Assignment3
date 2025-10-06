@@ -1,0 +1,66 @@
+{
+  "answer": "Here’s what the corpus suggests based on retrieved sources: presents properties, objects, and events in the physical environment of the animal, takes the place of the physical object in the debates about perception. If one takes that perspective then one can see that we have versions of relationalism and representationalism in higher-order theories. Relationalists take the first-order state, and it’s properties, to be revealed in the act of becoming aware of it. Representationalists think that we represent the object as having various properties and that the experiences we have when we dream or hallucinate are literally the same ones we are aware of in ordinary experience. This is the famous argument from hallucination. I think that the misrepresentation argument against higher-order theories of consciousness is actually akin to the argument from",
+  "citations": [
+    {
+      "doc_id": "D009",
+      "title": "Theories of Perception and Higher-Order Theories of Consciousness: AnÊAnalogy",
+      "source": "docs/D009.md",
+      "score": 0.231
+    },
+    {
+      "doc_id": "D009",
+      "title": "Theories of Perception and Higher-Order Theories of Consciousness: AnÊAnalogy",
+      "source": "docs/D009.md",
+      "score": 0.217
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.138
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.135
+    }
+  ],
+  "support_context": "presents properties, objects, and events in the physical environment of the animal, takes the place of the physical object in the debates about perception. If one takes that perspective then one can see that we have versions of relationalism and representationalism in higher-order theories. Relationalists take the first-order state, and it’s properties, to be revealed in the act of becoming aware of it. Representationalists think that we represent the object as having various properties and that the experiences we have when we dream or hallucinate are literally the same ones we are aware of in ordinary experience. This is the famous argument from hallucination. I think that the misrepresentation argument against higher-order theories of consciousness is actually akin to the argument from",
+  "query": "How does the argument from hallucination motivate representational versions of HOT (vs relational versions)?",
+  "retrieved_ids": [
+    "D009_c3",
+    "D009_c4",
+    "D002_c69",
+    "D002_c124"
+  ],
+  "contexts": [
+    "presents properties, objects, and events in the physical environment of the animal, takes the place of the physical object in the debates about perception. If one takes that perspective then one can see that we have versions of relationalism and representationalism in higher-order theories. Relationalists take the first-order state, and it’s properties, to be revealed in the act of becoming aware of it. Representationalists think that we represent the object as having various properties and that the experiences we have when we dream or hallucinate are literally the same ones we are aware of in ordinary experience. This is the famous argument from hallucination.\n\nI think that the misrepresentation argument against higher-order theories of consciousness is actually akin to the argument from",
+    "hat the misrepresentation argument against higher-order theories of consciousness is actually akin to the argument from hallucination, and shows roughly the same thing, viz. that the relationalist version of higher-order theory is not in a position to explain what it is that is in common between “veridical” higher-order states and empty higher-order states. As long as one accepts that these cases are phenomenologically the same, and some versions of higher-order theory commit you to that claim, then it seems to me that you must say that we are aware of the same thing in each case. In the perception debate representationalists tend to say that what we are ware of in each case are properties. So take my experience of a red ripe tomato and my “perfect” hallucination as of a red ripe tomato. I",
+    "ally by mimicking the requisite access relations in a computational model. Or one might be concerned instead with whether the phenomenal and qualitative properties of a conscious creature's mind can be a priori deduced from a description of the neural properties of its brain processes. Both are versions of the How question, but they ask about the prospects of very different explanatory projects, and thus may differ in their answers (Lycan 1996). It would be impractical, if not impossible, to catalog all the possible versions of the How question, but some of the main options can be listed.\n\nExplananda. Possible explananda would include the various sorts of state and creature consciousness distinguished above, as well as the seven features of consciousness listed in response to the What ques",
+    "ormation and thus some limited degree of consciousness, a consequence which both Tononi and Koch embrace as a form of panpsychism.\n\nA variety of arguments have been given in favor of dualist and other anti-physicalist theories of consciousness. Some are largelya priori in nature such as those that appeal to the supposed conceivability of zombies (Kirk 1970, Chalmers 1996) or versions of the knowledge argument (Jackson 1982, 1986) which aim to reach an anti-physicalist conclusion about the ontology of consciousness from the apparent limits on our ability to fully understand the qualitative aspects of conscious experience through third-person physical accounts of the brain processes. (See Jackson 1998, 2004 for a contrary view; see also entries on zombies, and qualia: the knowledge argument."
+  ],
+  "contexts_meta": [
+    {
+      "doc_id": "D009",
+      "title": "Theories of Perception and Higher-Order Theories of Consciousness: AnÊAnalogy",
+      "source": "docs/D009.md"
+    },
+    {
+      "doc_id": "D009",
+      "title": "Theories of Perception and Higher-Order Theories of Consciousness: AnÊAnalogy",
+      "source": "docs/D009.md"
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    }
+  ],
+  "support_score": 0.23108589429767762
+}

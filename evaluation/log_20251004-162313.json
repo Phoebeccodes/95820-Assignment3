@@ -1,0 +1,131 @@
+{
+  "answer": "Here’s what the corpus suggests based on retrieved sources: ongoing project of explaining consciousness will be accompanied by continuing debate about its status and prospects for success. 6. The functional question: Why does consciousness exist? The functional or Why question asks about the value or role or consciousness and thus indirectly about its origin. Does it have a function, and if so what is it? Does it make a difference to the operation of systems in which it is present, and if so why and how?",
+  "citations": [
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.162
+    },
+    {
+      "doc_id": "D001",
+      "title": "Evolutionary origin and the development of consciousness",
+      "source": "docs/D001.md",
+      "score": 0.139
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.139
+    },
+    {
+      "doc_id": "D001",
+      "title": "Evolutionary origin and the development of consciousness",
+      "source": "docs/D001.md",
+      "score": 0.124
+    },
+    {
+      "doc_id": "D003",
+      "title": "The hard problem of consciousnessÑA perspective from holistic philosophy",
+      "source": "docs/D003.md",
+      "score": 0.103
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.097
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.095
+    },
+    {
+      "doc_id": "D003",
+      "title": "The hard problem of consciousnessÑA perspective from holistic philosophy",
+      "source": "docs/D003.md",
+      "score": 0.084
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md",
+      "score": 0.08
+    }
+  ],
+  "support_context": "ongoing project of explaining consciousness will be accompanied by continuing debate about its status and prospects for success. 6. The functional question: Why does consciousness exist? The functional or Why question asks about the value or role or consciousness and thus indirectly about its origin. Does it have a function, and if so what is it? Does it make a difference to the operation of systems in which it is present, and if so why and how? If consciousness exists as a complex feature of biological systems, then its adaptive value is likely relevant to explaining its evolutionary origin, though of course its present function, if it has one, need not be the same as that it may have had when it first arose. Adaptive functions often change over biological time. Questions about the v",
+  "query": "What does an evolutionary/anthropological perspective suggest about why consciousness exists?",
+  "retrieved_ids": [
+    "D002_c89",
+    "D001_c89",
+    "D002_c33",
+    "D001_c1",
+    "D003_c9",
+    "D005_c70",
+    "D005_c15",
+    "D003_c16",
+    "D007_c17"
+  ],
+  "contexts": [
+    "ongoing project of explaining consciousness will be accompanied by continuing debate about its status and prospects for success.\n\n6. The functional question: Why does consciousness exist?\n   The functional or Why question asks about the value or role or consciousness and thus indirectly about its origin. Does it have a function, and if so what is it? Does it make a difference to the operation of systems in which it is present, and if so why and how? If consciousness exists as a complex feature of biological systems, then its adaptive value is likely relevant to explaining its evolutionary origin, though of course its present function, if it has one, need not be the same as that it may have had when it first arose. Adaptive functions often change over biological time. Questions about the v",
+    "this review was to contribute to the naturalistic theory of consciousness freed from the intentional or unintentional bias of vulgar reductionism (Krakauer et al., 2017). I appealed to the anthropological studies of human evolution and used the concept of working memory to establish a link between the naturalistic behaviour and its neural basis. Furthermore, if my prediction that current state of the subjective reality is similar to the ongoing interference pattern emerged from the neuronal spatio-temporal dynamics is true, it suggests a direct connection and alignment of the subjective experience and consciousness with the world rather than assuming indirect mechanisms. Thus, from the ontological perspective, this framework can be classified as realism because subjective reality and cons",
+    "n: What is consciousness? What are its principal features? And by what means can they be best discovered, described and modeled?\nThe Explanatory Question: How does consciousness of the relevant sort come to exist? Is it a primitive aspect of reality, and if not how does (or could) consciousness in the relevant respect arise from or be caused by nonconscious entities or processes?\nThe Functional Question: Why does consciousness of the relevant sort exist? Does it have a function, and if so what is it? Does it act causally and if so with what sorts of effects? Does it make a difference to the operation of systems in which it is present, and if so why and how?\nThe three questions focus respectively on describing the features of consciousness, explaining its underlying basis or cause, and expl",
+    "Evolutionary origin and the development of consciousness\nAbstract\nThis review seeks to combine advances in anthropology and neuroscience to investigate the adaptive value of human consciousness. It uses an interdisciplinary perspective on the origin of consciousness to refute the most common fallacies in considering consciousness, particularly, disregarding the evolutionary origin of the subjective reality in looking for the neural correlates of consciousness and divorcing studies in neuroscience and behavioural sciences. Various explanations linked to consciousness in the field of neuroscience, supplemented with the theoretical explanation of an experience as an ongoing process of overlap between intrinsic neural dynamics and stimulation can be summarised as the stochastic dynamics of one",
+    "al., 2019; Lavazza, 2019).\nThe cognitive paradigm of material view and reductionism also leads to the puzzle of consciousness in quantum physics. Matter and consciousness, which used to be philosophical issues, have become concrete scientific problems (Frank, 2015). Quantum mechanics has revealed some puzzling microscopic phenomena, such as wave-particle duality and quantum entanglement. These phenomena have challenged classical thinking regarding the objective physical reality and suggest an inseparable aspect of matter and consciousness, in which we cannot treat consciousness as an illusion. To solve the core problem of how quantum random collapse produces a well-ordered world, scientists have focused on consciousness as the key. John von Neumann argued that only consciousness could even",
+    "s does not affect the here advocated skeptical claim that empirical progress on consciousness does not, to a significant extent, drive progress on the “hard problem.”",
+    "g—might better be titled the “conceptual,” i.e., the philosophical, problem of consciousness. The phenomenon of consciousness, thus, is incorporating aspects of both an empirically testable trait and a concept not subject to empirical study, and I suggest to transpose this “twofoldness” to Chalmers’ distinction between the “easy” and the “hard” problem.\n\nCharacterizing the hard problem of consciousness as a conceptual problem, and maintaining that progress on conceptual problems is very limited, however, will question Chalmers’ claim that there is “no reason” to assume that the hard problem will remain unsolved. To the contrary, there may be good reasons to believe exactly this—although I will present some arguments for the view that some philosophical progress, in a certain sense yet to b",
+    "g tend to understand the world from a holistic perspective (Yutang, 1948).\n\nThis holistic philosophy has profoundly affected different cultural forms of the East and provided a series of effective social applications (Liu, 2008; Kafatos and Yang, 2016). As an important work from the perspective of holistic philosophy, this study discusses our understanding of Tao Te Ching. We propose that the theory of scientific cognition exhibits a paradigm shift in terms of perception. With a tendency implying that reconciling the dilemma of consciousness requires an abstract theoretical model that is not based on physical forms, the Taiji diagram in the philosophy of the holistic view is a candidate. We propose that the holistic perspective provides a potential solution and new inspirations to solve cu",
+    "y parts of consciousness, the idea of imagine someone just like yourself, except they’re not conscious. They do all the same things, and maybe every single person in the world except you is a philosopher’s zombie doing exactly as they would do as if they were conscious, but they’re not. As I mentioned, Dan Dennett, in his quite interesting book Consciousness Explained, which to my mind doesn’t quite explain consciousness, but does do some good things. It does do a remarkable job of demolishing the concept of the philosopher’s zombie on the grounds that anything that acted just like you and me, pretty much by definition, must be conscious. Otherwise, it wouldn’t be able to do the things it does, the consciousness is a fundamental biological phenomenon. If we didn’t have it, we wouldn’t do w"
+  ],
+  "contexts_meta": [
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D001",
+      "title": "Evolutionary origin and the development of consciousness",
+      "source": "docs/D001.md"
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D001",
+      "title": "Evolutionary origin and the development of consciousness",
+      "source": "docs/D001.md"
+    },
+    {
+      "doc_id": "D003",
+      "title": "The hard problem of consciousnessÑA perspective from holistic philosophy",
+      "source": "docs/D003.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    },
+    {
+      "doc_id": "D003",
+      "title": "The hard problem of consciousnessÑA perspective from holistic philosophy",
+      "source": "docs/D003.md"
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md"
+    }
+  ],
+  "support_score": 0.16199800009493617
+}

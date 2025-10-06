@@ -1,0 +1,105 @@
+{
+  "answer": "Here’s what the corpus suggests based on retrieved sources: ga (2011) has introduced the idea of an “interpreter module” based in the left hemisphere that makes sense of our actions in any inferential way and constructs an ongoing narrative of our actions and experience. Though the theory is not intended as a complete theory of consciousness, it accords a major role to such interpretative narrative activity. 9.5 Cognitive Theories A number theories of consciousness associate it with a distinct cognitive architecture or with a special pattern of activity with that structure. Global Workspace. A major psychological example of the cognitive approach is the Global Workspace theory. As initially developed by Bernard Baars (1988)) global workspace theory describes consciousness in terms of a competition among processors and outputs for a limited capaci",
+  "citations": [
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.248
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md",
+      "score": 0.216
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.211
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md",
+      "score": 0.211
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md",
+      "score": 0.202
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.201
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md",
+      "score": 0.177
+    }
+  ],
+  "support_context": "ga (2011) has introduced the idea of an “interpreter module” based in the left hemisphere that makes sense of our actions in any inferential way and constructs an ongoing narrative of our actions and experience. Though the theory is not intended as a complete theory of consciousness, it accords a major role to such interpretative narrative activity. 9.5 Cognitive Theories A number theories of consciousness associate it with a distinct cognitive architecture or with a special pattern of activity with that structure. Global Workspace. A major psychological example of the cognitive approach is the Global Workspace theory. As initially developed by Bernard Baars (1988)) global workspace theory describes consciousness in terms of a competition among processors and outputs for a limited capaci",
+  "query": "What is Global Workspace Theory (GWT) and what does it predict neurally?",
+  "retrieved_ids": [
+    "D002_c161",
+    "D007_c102",
+    "D005_c24",
+    "D007_c20",
+    "D007_c58",
+    "D002_c162",
+    "D007_c1"
+  ],
+  "contexts": [
+    "ga (2011) has introduced the idea of an “interpreter module” based in the left hemisphere that makes sense of our actions in any inferential way and constructs an ongoing narrative of our actions and experience. Though the theory is not intended as a complete theory of consciousness, it accords a major role to such interpretative narrative activity.\n\n9.5 Cognitive Theories\nA number theories of consciousness associate it with a distinct cognitive architecture or with a special pattern of activity with that structure.\n\nGlobal Workspace. A major psychological example of the cognitive approach is the Global Workspace theory. As initially developed by Bernard Baars (1988)) global workspace theory describes consciousness in terms of a competition among processors and outputs for a limited capaci",
+    "about what areas of the brain will be activated when which activities are undertaken that are conscious or not conscious. And that GWT, at least the Stanislas Dehaene variety built on your work though extended and changed a bit, predicts more for brain activation. And the Christof Koch version of IIT predicts more midbrain and a little further back… All this in the cortex, midbrain isn’t the right word. But further back in the brain, than GWT predicts. And that these are carefully curated experiments that the two theories give different results on where the activations will turn up when people are put through their paces.\n\nBernard: Yeah. I wrote a paper, I think it’s 2013 by now, updating global workspace theory in terms of our radically increased knowledge of the brain. That formulation o",
+    "unding at the cellular level for the large-scale theories of consciousness (e.g., for the integrated information theory, but also for the global workspace theory) and might also be a candidate for elucidating (a part of) the—long-elusive—neuronal mechanism of general anesthesia (Aru et al., 2020), but profound empirical testing is still outstanding.\n\nThere is, to be sure, a highly controversial debate on the differing empirical theories of consciousness, and strong disagreement, e.g., between (hypotheses of) the global neuronal workspace theory and the integrated information theory, and experimental findings are often described through the lens of a given theory, resulting in “dramatically different” pictures (Yaron et al., 2022). This disagreement notwithstanding, however, there are centr",
+    "think is really funny, because people read each other on these kinds of things, and then wondered, very cleverly, and very honestly, about what was really going on. Galileo, in some sense, cracked the problem of acceleration in earth gravity that Aristotle had posed in the 4th century BC.\n\nJim: Let’s take that idea of limiting, and simplifying, and now we’ll turn to global workspace theory. As you present it, particularly in the original book, the 1988 version that’s incorporated into the On Consciousness book. You specifically say that global workspace theory is a functional model of consciousness, what it does, how it does it. You avoid directly wrestling with the so-called David Chalmers hard problem. Could you kind of draw that line a little bit more clearly than I was able to do there",
+    "ines and had no consciousness. That seems kind of unlikely to me. What is GWT and your own thinking on that topic?\n\nBernard: Well, you have to realize that GWT is a scaffolding, it’s a framework. And as we learn more evidence, we can try to fill in the framework. One of the great acts of filling in, as far as I’m concerned, is the emergence of cortex, over the last 50 years or something like that, as the organ of consciousness. GWT, as such, doesn’t say anything about it. It doesn’t pinpoint the cortex, which fills 80% of the volume between your ears. Cortex is just sitting there for all we knew at that time. But then we started to learn more and more and more about the cortex. And now it turns out that you can consider the system of the cortex, which is called the corticothalamic system,",
+    "bal workspace theory describes consciousness in terms of a competition among processors and outputs for a limited capacity resource that “broadcasts” information for widespread access and use. Being available in that way to the global workspace makes information conscious at least in the access sense. It is available for report and the flexible control of behavior. Much like Dennett's “cerebral celebrity”, being broadcast in the workspace makes contents more accessible and influential with respect to other contents and other processors. At the same time the original content is strengthened by recurrent support back from the workspace and from other contents with which it coheres. The capacity limits on the workspace correspond to the limits typically placed on focal attention or working me",
+    "Jim: Today’s guest is Bernie Baars. Bernie is the co-founder and editor in chief of the Society for Mind Brain Sciences. He’s also a former senior fellow and current affiliated fellow in theoretical neurobiology at the Neurosciences Institute in La Jolla, California. He is best known as the originator of the global workspace theory, a theory of human cognitive architecture and consciousness. Welcome, Bernie.\n\nBernard: Thank you, I really like being here.\n\nJim: Yeah, I’m glad to have you on. You didn’t know this until a few minutes ago, but I’ve been reading your stuff for 25 years, back to some of the earlier papers, and books and things. The global workspace theory, which you are the originator of, has always for me been the… I call it my default theory of consciousness when I’m thinking"
+  ],
+  "contexts_meta": [
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md"
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md"
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D007",
+      "title": "Transcript of Episode 108 Ð Bernard Baars on Consciousness",
+      "source": "docs/D007.md"
+    }
+  ],
+  "support_score": 0.24819127482107214
+}

@@ -1,0 +1,53 @@
+{
+  "answer": "Here’s what the corpus suggests based on retrieved sources: ehensive understanding of consciousness will likely require theories of many types. One might usefully and without contradiction accept a diversity of models that each in their own way aim respectively to explain the physical, neural, cognitive, functional, representational and higher-order aspects of consciousness. There is unlikely to be any single theoretical perspective that suffices for explaining all the features of consciousness that we wish to understand. Thus a synthetic and pluralistic approach may provide the best road to future progress.",
+  "citations": [
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.22
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.2
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.169
+    }
+  ],
+  "support_context": "ehensive understanding of consciousness will likely require theories of many types. One might usefully and without contradiction accept a diversity of models that each in their own way aim respectively to explain the physical, neural, cognitive, functional, representational and higher-order aspects of consciousness. There is unlikely to be any single theoretical perspective that suffices for explaining all the features of consciousness that we wish to understand. Thus a synthetic and pluralistic approach may provide the best road to future progress.",
+  "query": "Why might progress on consciousness benefit from a pluralistic theoretical stance?",
+  "retrieved_ids": [
+    "D002_c183",
+    "D005_c28",
+    "D005_c63"
+  ],
+  "contexts": [
+    "ehensive understanding of consciousness will likely require theories of many types. One might usefully and without contradiction accept a diversity of models that each in their own way aim respectively to explain the physical, neural, cognitive, functional, representational and higher-order aspects of consciousness. There is unlikely to be any single theoretical perspective that suffices for explaining all the features of consciousness that we wish to understand. Thus a synthetic and pluralistic approach may provide the best road to future progress.",
+    "beit clearly in a small subset of patients only, significantly impact the recovery of patients with disorders of consciousness in the future (see Edlow et al., 2021, for a recent review).\n\n4 Progress on the “Conceptual,” i.e., Philosophical, Problem of Consciousness\nEmpirical progress, thus, in investigating consciousness and its neural underpinnings is undisputed, but this empirical progress is not paralleled by an equally substantial progress in understanding consciousness in the philosophical sense, i.e., in elucidating the conceptual relation between the experiential and the physical.\n\nThe question of whether there is progress in philosophy—of whether there is some sort of progress at all, or (as it is sometimes formulated) of whether there is “enough” progress, i.e., progress to an ex",
+    "glass-empty” or a “glass-half-empty” view of philosophical progress on consciousness is appropriate (see Chalmers, 2015, for this expression, and for a defense of the “glass-half-empty” view). The claim advocated here is that empirical progress and philosophical progress on consciousness are essentially uncoupled from each other: Empirical progress will not lead to philosophical progress on consciousness (as some physicalists seem to assume),Footnote1 and also, there will be no “parallel” progress of the two when only philosophers are working out “more refined theories” about the conceptual problem of consciousness (as Chalmers, 1995, seemed to hope). In particular, it is unclear how the process of eliminating theories—“as a necessary means of making progress” (Yaron et al., 2022)—that we"
+  ],
+  "contexts_meta": [
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    }
+  ],
+  "support_score": 0.2197379950398439
+}

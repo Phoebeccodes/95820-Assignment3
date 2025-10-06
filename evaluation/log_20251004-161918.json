@@ -1,0 +1,79 @@
+{
+  "answer": "Here’s what the corpus suggests based on retrieved sources: Abstract The so-called hard problem of consciousness is a chimera, a distraction from the hard question of consciousness, which is once some content reaches consciousness, ‘then what happens?’. This question is seldom properly asked, for reasons good and bad, but when asked it opens up avenues of research that promise to dissolve the hard problem and secure a scientifically sound theory of how the human brain produces the (sometimes illusory) convictions that mislead us. This article is part of the theme issue ‘Perceptual consciousness and cognitive access'. 1. The hard question is not the hard problem David Chalmers (‘Facing up to the hard problem of consciousness’ [1]) focused the attention of people researching consciousness by drawing a distinction between the ‘easy’ problems of c",
+  "citations": [
+    {
+      "doc_id": "D010",
+      "title": "Facing up to the hard question of consciousness",
+      "source": "docs/D010.md",
+      "score": 0.497
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.341
+    },
+    {
+      "doc_id": "D010",
+      "title": "Facing up to the hard question of consciousness",
+      "source": "docs/D010.md",
+      "score": 0.308
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md",
+      "score": 0.305
+    },
+    {
+      "doc_id": "D010",
+      "title": "Facing up to the hard question of consciousness",
+      "source": "docs/D010.md",
+      "score": 0.305
+    }
+  ],
+  "support_context": "Abstract The so-called hard problem of consciousness is a chimera, a distraction from the hard question of consciousness, which is once some content reaches consciousness, ‘then what happens?’. This question is seldom properly asked, for reasons good and bad, but when asked it opens up avenues of research that promise to dissolve the hard problem and secure a scientifically sound theory of how the human brain produces the (sometimes illusory) convictions that mislead us. This article is part of the theme issue ‘Perceptual consciousness and cognitive access'. 1. The hard question is not the hard problem David Chalmers (‘Facing up to the hard problem of consciousness’ [1]) focused the attention of people researching consciousness by drawing a distinction between the ‘easy’ problems of c",
+  "query": "What is the 'hard question' of consciousness and how does it differ from the 'hard problem'?",
+  "retrieved_ids": [
+    "D010_c1",
+    "D005_c15",
+    "D010_c4",
+    "D005_c70",
+    "D010_c52"
+  ],
+  "contexts": [
+    "Abstract\nThe so-called hard problem of consciousness is a chimera, a distraction from the hard question of consciousness, which is once some content reaches consciousness, ‘then what happens?’. This question is seldom properly asked, for reasons good and bad, but when asked it opens up avenues of research that promise to dissolve the hard problem and secure a scientifically sound theory of how the human brain produces the (sometimes illusory) convictions that mislead us.\n\nThis article is part of the theme issue ‘Perceptual consciousness and cognitive access'.\n\n1. The hard question is not the hard problem\n   David Chalmers (‘Facing up to the hard problem of consciousness’ [1]) focused the attention of people researching consciousness by drawing a distinction between the ‘easy’ problems of c",
+    "g—might better be titled the “conceptual,” i.e., the philosophical, problem of consciousness. The phenomenon of consciousness, thus, is incorporating aspects of both an empirically testable trait and a concept not subject to empirical study, and I suggest to transpose this “twofoldness” to Chalmers’ distinction between the “easy” and the “hard” problem.\n\nCharacterizing the hard problem of consciousness as a conceptual problem, and maintaining that progress on conceptual problems is very limited, however, will question Chalmers’ claim that there is “no reason” to assume that the hard problem will remain unsolved. To the contrary, there may be good reasons to believe exactly this—although I will present some arguments for the view that some philosophical progress, in a certain sense yet to b",
+    "ted overthrow of what might be considered normal science.\n\nI have been arguing for decades [3–8] that Chalmers was mis-focusing our attention, exaggerating an artefact of inquiry that I identified in 1991: the failure to ask, and answer, what I called the hard question: ‘And then what happens?’ [9, p. 255]. The question, more specifically, is: once some item or content ‘enters consciousness’, what does this cause or enable or modify? For several reasons, researchers have typically either postponed addressing this question or failed to recognize—and assert—that their research on the ‘easy problems’ can be seen as addressing and resolving aspects of the hard question, thereby indirectly dismantling the hard problem piece by piece, without need of any revolution in science. The causes of the",
+    "s does not affect the here advocated skeptical claim that empirical progress on consciousness does not, to a significant extent, drive progress on the “hard problem.”",
+    "h of positive and negative valences that accompany, and control the destiny, of all contents, not just obviously emotionally salient events such as obsessive memories of suffering or embarrassment or lust, but the most esoteric and abstract theoretical reflections [33]. Marcel Kinsbourne has argued (M. Kinsbourne 2011, personal communication; see also [34]) that what makes any problem hard is that something false but attractive stands in its way. Solving hard problems takes more energy, more effort, more deliberate tactics of self-control, because tempting, easier, courses of action beckon. As I have often observed, my hard problem is finding more effective ways of showing people that Chalmers' hard problem is a chimera.\n\nThe general reason, I surmise, why thinking can be hard, and thinkin"
+  ],
+  "contexts_meta": [
+    {
+      "doc_id": "D010",
+      "title": "Facing up to the hard question of consciousness",
+      "source": "docs/D010.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    },
+    {
+      "doc_id": "D010",
+      "title": "Facing up to the hard question of consciousness",
+      "source": "docs/D010.md"
+    },
+    {
+      "doc_id": "D005",
+      "title": "Progress in Understanding Consciousness? Easy and Hard Problems, and Philosophical and Empirical Perspectives",
+      "source": "docs/D005.md"
+    },
+    {
+      "doc_id": "D010",
+      "title": "Facing up to the hard question of consciousness",
+      "source": "docs/D010.md"
+    }
+  ],
+  "support_score": 0.4968242505576122
+}

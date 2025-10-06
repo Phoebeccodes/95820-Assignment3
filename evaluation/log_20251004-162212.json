@@ -1,0 +1,144 @@
+{
+  "answer": "Here’s what the corpus suggests based on retrieved sources: se states are unconscious there is nothing that it is like for the subject to be in them (ex hypothesi). Now suppose I have an appropriate higher-order thought to the effect that I am seeing red (but not some particular shade of red). The content of the higher-order thought does not distinguish between the two first-order states so there is no good reason to think that one of them is consciousness and the other is not. Yet common sense seems to indicate that one of them could be conscious and the other non-conscious, so there is a problem for higher-order thought theory. The basic idea behind the objection is that there could be two first-order states that are somewhat similar in some way, and there could be a fact of the matter about which of the two first-order states is conscious while",
+  "citations": [
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.328
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.298
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.295
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.29
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.281
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.277
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.261
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md",
+      "score": 0.252
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md",
+      "score": 0.222
+    },
+    {
+      "doc_id": "D009",
+      "title": "Theories of Perception and Higher-Order Theories of Consciousness: AnÊAnalogy",
+      "source": "docs/D009.md",
+      "score": 0.215
+    }
+  ],
+  "support_context": "se states are unconscious there is nothing that it is like for the subject to be in them (ex hypothesi). Now suppose I have an appropriate higher-order thought to the effect that I am seeing red (but not some particular shade of red). The content of the higher-order thought does not distinguish between the two first-order states so there is no good reason to think that one of them is consciousness and the other is not. Yet common sense seems to indicate that one of them could be conscious and the other non-conscious, so there is a problem for higher-order thought theory. The basic idea behind the objection is that there could be two first-order states that are somewhat similar in some way, and there could be a fact of the matter about which of the two first-order states is conscious while",
+  "query": "How do higher-order thought (HOT) theories explain phenomenal consciousness, and what is Block’s objection about indeterminate targeting?",
+  "retrieved_ids": [
+    "D008_c2",
+    "D008_c4",
+    "D002_c140",
+    "D008_c5",
+    "D008_c9",
+    "D008_c7",
+    "D008_c3",
+    "D002_c138",
+    "D008_c1",
+    "D009_c4"
+  ],
+  "contexts": [
+    "se states are unconscious there is nothing that it is like for the subject to be in them (ex hypothesi). Now suppose I have an appropriate higher-order thought to the effect that I am seeing red (but not some particular shade of red). The content of the higher-order thought does not distinguish between the two first-order states so there is no good reason to think that one of them is consciousness and the other is not. Yet common sense seems to indicate that one of them could be conscious and the other non-conscious, so there is a problem for higher-order thought theory.\n\nThe basic idea behind the objection is that there could be two first-order states that are somewhat similar in some way, and there could be a fact of the matter about which of the two first-order states is conscious while",
+    "enge.\n\nBut stepping back from the descriptivism vs. causal theories of reference for a second, I this objection helps to bring out the differences between the way in which David thinks abut higher-order thought theory and they way that I tend to think about it.\n\nDavid has presented the higher-order thought theory as a theory of conscious states. It is presented as giving an answer to the following question:\n\nHow can the very same first-order state occur consciously and also non-consciously?\nThe difference between these two cases is that when the state is conscious it is accompanied by a higher-order thought to the effect that one is currently in the state. Putting things this way makes Block’s challenge look pressing. We want to know which first-order state is conscious!\n\nI trend to think",
+    "igher-order theories come in two main variants that differ concerning the psychological mode of the relevant conscious-making meta-mental states. Higher-order thought (HOT) theories take the required higher-order state to be an assertoric thought-like meta-state (Rosenthal 1986, 1993). Higher-order perception (HOP) theories take them to be more perception-like and associated with a kind of inner sense and intra-mental monitoring systems of some sort (Armstrong 1981, Lycan 1987, 1996).\n\nEach has its relative strengths and problems. HOT theorists note that we have no organs of inner sense and claim that we experience no sensory qualities other than those presented to us by outer directed perception. HOP theorists on the other hand can argue that their view explains some of the additional con",
+    "this way makes Block’s challenge look pressing. We want to know which first-order state is conscious!\n\nI trend to think of the higher-order thought theory as a theory of phenomenal consciousness. It makes the claim that phenomenal consciousness consists in having the appropriate higher-order thought. By phenomenal consciousness I mean that there is something that it is like for the organism in question. I want to distinguish phenomenal consciousness from state consciousness. A state is state-conscious when it is the target of an appropriate higher-order awareness. A state is phenomenally conscious when there is something that it is like for one to be in the state. A lot of confusion is caused because people use ‘conscious state’ for both of these notions. A state of which I am aware is nat",
+    "enomenally conscious I think this is somewhat mitigated by the fact that we can none the less say that the first-order state is a conscious state when it is targeted by the appropriate higher-order awareness. This is because all there is to being a conscious state, as I use the term here, is that the state is targeted by an appropriate higher-order awareness. The advantage to putting things in this way is that it makes it clear what the higher-order theory is a theory of and that the objection from Block is clearly assuming that first-order states must be phenomenally conscious.",
+    "higher-order state is the one that is ‘picked out’ by the higher-order state. And what it is like for the subject to be in that target first-order state consists in there being the right kind of higher-order awareness. Having the appropriate higher-order state is all there is to there being something that it is like to be in the first-order state.\n\nI tend to think that maybe we want to give different answers to these two challenges. Regardless of which first-order state is targeted by the higher-order awareness the state which there is something that it is like for the subject to be in is the higher-order state itself. This higher-order state makes one aware of being in a first-order state, and that is just what phenomenal consciousness is. Thus it will seem to you as though you are in a",
+    "imilar in some way, and there could be a fact of the matter about which of the two first-order states is conscious while there is a higher-order thought that does not distinguish between the two states. David’s views about intentional content tend toward descriptivism and so he thinks that the way in which a higher-order thought refers to its target first-order state is via describing it. I tend to have more sympathy with causal/historical accounts of intentional content (I even wrote about this back in 2007: Two Concepts of Transitive Consciousness) than David does but I think in this kind of case he does think that these kinds of considerations will answer Block’s challenge.\n\nBut stepping back from the descriptivism vs. causal theories of reference for a second, I this objection helps to",
+    "hensive, but seven main types of theories may help to indicate the basic range of options: higher-order theories, representational theories, interpretative narrative theories, cognitive theories, neural theories, quantum theories and nonphysical theories. The categories are not mutually exclusive; for example, many cognitive theories also propose a neural substrate for the relevant cognitive processes. Nonetheless grouping them in the seven classes provides a basic overview.\n\n9.1 Higher-order theories\nHigher-order (HO) theories analyze the notion of a conscious mental state in terms of reflexive meta-mental self-awareness. The core idea is that what makes a mental state M a conscious mental state is the fact that it is accompanied by a simultaneous and non-inferential higher-order (i.e., m",
+    "No too long ago Jake Berger and I presented a paper we are working on at the NYU philosophy of mind discussion session. There was a lot of very interesting discussion and there are a couple of themes I plan on writing about (if I ever get the chance I am teaching four classes in our short six week winter semester and it is a bit much).\n\nOne very interesting objection that came up, and was discussed in email afterwards, was whether HOT theory has the resources to say which first-order state is the conscious state. Ned Block raised this objection in the following way. Suppose I have two qualitative first-order states that are, say, slightly different shades of red. When these states are unconscious there is nothing that it is like for the subject to be in them (ex hypothesi). Now suppose I h",
+    "hat the misrepresentation argument against higher-order theories of consciousness is actually akin to the argument from hallucination, and shows roughly the same thing, viz. that the relationalist version of higher-order theory is not in a position to explain what it is that is in common between “veridical” higher-order states and empty higher-order states. As long as one accepts that these cases are phenomenologically the same, and some versions of higher-order theory commit you to that claim, then it seems to me that you must say that we are aware of the same thing in each case. In the perception debate representationalists tend to say that what we are ware of in each case are properties. So take my experience of a red ripe tomato and my “perfect” hallucination as of a red ripe tomato. I"
+  ],
+  "contexts_meta": [
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D002",
+      "title": "Consciousness",
+      "source": "docs/D002.md"
+    },
+    {
+      "doc_id": "D008",
+      "title": "Philosophy of Mind",
+      "source": "docs/D008.md"
+    },
+    {
+      "doc_id": "D009",
+      "title": "Theories of Perception and Higher-Order Theories of Consciousness: AnÊAnalogy",
+      "source": "docs/D009.md"
+    }
+  ],
+  "support_score": 0.32753368406509065
+}
